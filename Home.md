@@ -1,5 +1,9 @@
-### Welcome to the wiki for Pypeline, a custom library for AnyLogic. 
+## Welcome to the wiki for Pypeline, a custom library for AnyLogic. 
 
-This section is currently incomplete.
+Provided in this wiki is various forms of documentation - from general overviews and technical explanations to tutorials and troubleshooting.
 
-The eventual goal is to have this wiki serve as a more "live" document than the currently static user guide. In addition to copying (or maybe entirely migrating) the user guide here, I hope to also have a few simple how-tos (more step-by-step than the demo models) and have a Q&A section.
+### Contributing
+Feel free to contribute to the project itself by forking the library and submitting a pull request. This may include updates to the library itself, improvements or new demo/example models, or to this wiki.
+
+### Contact
+The best way to submit a comment, question, suggestion, or a bug is through the "Issues" tab.
