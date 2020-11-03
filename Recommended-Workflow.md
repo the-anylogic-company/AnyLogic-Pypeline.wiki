@@ -2,7 +2,7 @@
 
 There's a few tips you can use to optimize your usage of Pypeline.
 
-### On calling defined objects (functions, classes, etc)
+### On calling defined objects (functions, classes, etc) / using local imports
 
 While Pypeline allows you to seamlessly execute Python code inside AnyLogic, it should ideally be used in a way that most of your algorithms and function definitions are written outside of AnyLogic. 
 
@@ -24,7 +24,9 @@ In lieu of the function definition placed on my model's startup, I can now direc
 
 ![Using run to import](images/Workflow-runImport.png)
 
-Now, this function is called in exactly the same way as with the string-defined version.
+Now, this function is called in exactly the same way as with the string-defined version. 
+
+This is possible because in addition to being able to import built-in and installed libraries, Python also supports local imports. For more on the import system, you can read the [official Python documentation](https://docs.python.org/3/reference/import.html). For a more beginner-friendly explanation, see ["The Definitive Guide to Python import Statements"](https://chrisyeh96.github.io/2017/08/08/definitive-guide-python-imports.html).
 
 ### On passing data to Python
 
