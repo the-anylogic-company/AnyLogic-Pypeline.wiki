@@ -1,7 +1,6 @@
 ## Basic usage
 
-This section covers the primary way of communicating between your AnyLogic model and Python. For more advanced topics, such as 
-There are two primary functions of the Communicator that you will be using:
+This section covers the primary way of communicating between your AnyLogic model and Python. There are two primary functions of the Communicator that you will be using:
 
 1. run(String...)
  - This function is for statements that do _not_ have any sort of return value (e.g., import statements, variable assignments/updates)
