@@ -12,11 +12,11 @@ TODO - expand and provide examples
   * Only applicable to non-agent/population types.
 * fromAgentJson(String json, Class agentClazz)
   * Returns an agent of the agent-class.
-* fromAgentJson(String json, Class agentClazz, Engine engine, Agent owner, AgentArrayList population)
+* fromAgentJson(String json, Class agentClazz, AgentArrayList population)
   * Converts the agent then adds them to the specified (existing) population inside of the owner agent.
   * Returns nothing.
 * fromPopulationJson(String json, Class agentClazz, Agent owner)
-  * Returns an arraylist of the agent-class.
-* fromPopulationJson(String json, Class agentClazz, Engine engine, Agent owner, AgentArrayList population)
+  * Returns an arraylist of type "agentClazz"; the "owner" is the agent you're calling this from or any valid agent.
+* fromPopulationJson(String json, Class agentClazz, AgentArrayList population)
   * Converts the agents in the provided json array, then adds them to the specified (existing) population inside of the owner agent.
   * Returns nothing.
