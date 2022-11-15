@@ -73,7 +73,8 @@ _The following functions can have 'X' replaced with 'Packages', 'Classes', or 'N
 
 Take the following model for example. 
 
-TODO insert picture
+![ss-75](https://user-images.githubusercontent.com/40703071/202037873-864bfc05-5389-41af-bc5e-e9a5defbfff6.png)
+
 
 In the button is the following code:
 
