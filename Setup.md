@@ -1,6 +1,6 @@
 1. Before you can start using Pypeline, you’ll need to add the library to your AnyLogic environment. Place the Pypeline jar file in a location where it won’t be moved from (or accidently deleted). 
 2.	Inside AnyLogic, from within the Palette panel, select the “+” button on the bottom left. Then select “Manage libraries…”, then “Add”, then select the Pypeline jar file. Confirm all open windows.
-    - Further details for adding a custom AnyLogic library are described in this AnyLogic help article. 
+    - Further details for adding a custom AnyLogic library are described in the AnyLogic help article, ["Managing Libraries"](https://anylogic.help/advanced/libraries/managing-libraries.html#managing-libraries).
 3.	Afterwards, you should see a new tab in your AnyLogic palette, as shown below:
 
 ![Object in palette](images/Setup-palette.png)
