@@ -1,6 +1,8 @@
 ## Basic Concepts in AnyLogic <-> Python Communication
 
-This section covers the primary ways of communicating between your AnyLogic model and Python. Pypeline gives you the ability to communicate with Python **interactively** (i.e., like in a standard REPL shell) or **non-interactively** (i.e., in a one-off script mode). 
+This section covers the primary ways of communicating between your AnyLogic model and Python. Many of the same concepts are also covered (and made into a hands-on tutorial) by the provided example model "Basic Functionality (Interactive)", downloadable from the releases page. 
+
+Overview: Pypeline gives you the ability to communicate with Python **interactively** (i.e., like in a standard REPL shell) or **non-interactively** (i.e., in a one-off script mode). 
 
 Note that the usage instructions below are written using the most verbose workflow in order to most fully explain all the concepts. There are more direct and compact ways to accomplish the same tasks (*the recommended workflow*) which utilize "shortcut" variants of the functions; these are detailed in their own section.
 
