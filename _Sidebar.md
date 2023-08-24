@@ -4,8 +4,8 @@
 * [Setup][setup]
 
 ### Usage
-* [Basic functions][usage_basic]
-* [Advanced functions][usage_advanced]
+* [Basic Usage][usage_basic]
+* [Advanced Usage][usage_advanced]
 * [Troubleshooting][troubleshooting]
 
 ### Technical details
