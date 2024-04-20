@@ -41,6 +41,8 @@ The unofficial solution is to recompile the library for your own version. Howeve
 
 ---
 
+### Executable path error
+
 **Problem:** 
 
 After running your AnyLogic model, you receive an error during model startup with a message about the path to the Python executable (an example can be seen in the first image below). Clicking on the Communicator object shows "null" or "Info n/a" (seen in the second image below). 
@@ -67,6 +69,8 @@ You have two options:
 
 ---
 
+### No executable found error
+
 **Problem:** 
 
 After running your AnyLogic model, you receive an error during model startup with a message about no Python executable being located at the specified path (an example can be seen in the first image below). Clicking on the Communicator object shows "null" or "Info n/a" (seen in the second image below). 
@@ -84,6 +88,8 @@ No version of Python could be found based on how the Communicator's properties w
 For the custom path specified in the Communicator's properties, ensure that it is correct and points to a valid Python executable.
 
 ---
+
+### IOException error
 
 **Problem:** 
 
@@ -107,6 +113,8 @@ Please see the solution to the first problem. Additionally, if you do not want t
 
 
 ---
+
+### Invalid escape sequence build error
 
 **Problem:** 
 
@@ -133,6 +141,8 @@ Most likely, you are on a Windows machine and have the command to call Python se
 ![Corrected path](images/Troubleshooting-4.5_PropertiesAfter.png)
 
 ---
+
+### Generic error troubleshooting
 
 **Problem:** 
 
@@ -181,6 +191,8 @@ Specifically, it first checks to see whether the attempt was successful. If not,
 If this is still unclear, create a new AnyLogic model and play around with it yourself. Additionally, the demo model called "Demo – Basic Functions" shows an example of this. 
  
 ---
+
+### (Mac OS) Python selection problems
 
 **Problem:** 
 
