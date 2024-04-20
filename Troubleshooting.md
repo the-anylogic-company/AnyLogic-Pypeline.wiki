@@ -2,6 +2,45 @@
 
 As Pypeline relies on the existence of Python in your system path, and with each system being different, you may encounter different issues when trying to setup or during use. This page aims to help with troubleshooting by describing potential problems, explaining why they occur, and solutions. 
 
+---
+
+### Unable to add the library
+
+**Problem:**
+
+When trying to add the library, you receive a message about how "the model was created by a newer version of AnyLogic".
+
+_Example:_
+
+![324171160-9b1ea26d-9529-495b-90f3-7f0d8d77c874](https://github.com/t-wolfeadam/AnyLogic-Pypeline/assets/40703071/61138e65-e4cb-4b97-b3fa-5a57f661e7a7)
+
+**Explanation:**
+
+The error message refers to the library as a model because all libraries you add to your palette (such as Pypeline) are technically AnyLogic models! And as AnyLogic models are not forwards compatible, trying to open a model created in a version after the one you have installed will not work.
+
+Additionally, disregard the "ALP version" number - this is referring to an internal versioning number that is typically a few versions behind your current one. In the example above, ALP version 8.8.3 was used by later versions of 8.8.6. An unmaintained lookup table can be found [in this gist](https://gist.github.com/t-wolfeadam/864974c97dfbbd2f4446c7c750e3d223).
+
+**Solution:**
+
+The official solution (recommended) is to upgrade your AnyLogic version to the latest version or to contact the support team if you want a specific version.
+
+The unofficial solution is to recompile the library for your own version. However to do this requires manually modifying the source ALP file in a text editor, so do this at your own risk (there is little, but it needs to be said). Here are the steps:
+
+1. Download this repo to your local directory (e.g., Code tab > green 'Code' button > Download zip > extract)
+2. In a text editor, open the file 'AnyLogic-Pypeline/Source/AL-Pypeline Library/Pypeline Library.alp". Keep it open while you do the next steps.
+3. Find (or create) a model created in your current AnyLogic version. Open its "alp" file in any text editor. 
+    
+    Hint: From inside AnyLogic, you can see where a model is saved by clicking on its name in the Projects panel, then checking the Properties panel
+
+4. Within the first few lines, you should see one starting with `<AnyLogicWorkspace`, copy that entire line.
+5. In the Pypeline alp file from the earlier step, replace its `<AnyLogicWorkspace` line with the copied one.
+6. Save and close the text files.
+7. Open AnyLogic and then the model "Pypeline Library.alp"
+8. Click the ![build-icon](https://anylogic.help/anylogic/ui/images/toolbars/Build_co.gif) build button, fix any errors (there typically should be none).
+9. Export the library, saving the jar to a location where it won't be removed or deleted. For more on this step, see the help article [Library Editor > Exporting](https://anylogic.help/advanced/libraries/library-editor.html#library-editor).
+
+---
+
 **Problem:** 
 
 After running your AnyLogic model, you receive an error during model startup with a message about the path to the Python executable (an example can be seen in the first image below). Clicking on the Communicator object shows "null" or "Info n/a" (seen in the second image below). 
