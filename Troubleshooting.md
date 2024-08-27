@@ -12,13 +12,13 @@ When trying to add the library, you receive a message about how "the model was c
 
 _Example:_
 
-![324171160-9b1ea26d-9529-495b-90f3-7f0d8d77c874](https://github.com/t-wolfeadam/AnyLogic-Pypeline/assets/40703071/61138e65-e4cb-4b97-b3fa-5a57f661e7a7)
+![324171160-9b1ea26d-9529-495b-90f3-7f0d8d77c874](https://github.com/the-anylogic-company/AnyLogic-Pypeline/assets/40703071/61138e65-e4cb-4b97-b3fa-5a57f661e7a7)
 
 **Explanation:**
 
 The error message refers to the library as a model because all libraries you add to your palette (such as Pypeline) are technically AnyLogic models! And as AnyLogic models are not forwards compatible, trying to open a model created in a version after the one you have installed will not work.
 
-Additionally, disregard the "ALP version" number - this is referring to an internal versioning number that is typically a few versions behind your current one. In the example above, ALP version 8.8.3 was used by later versions of 8.8.6. An unmaintained lookup table can be found [in this gist](https://gist.github.com/t-wolfeadam/864974c97dfbbd2f4446c7c750e3d223).
+Additionally, disregard the "ALP version" number - this is referring to an internal versioning number that is typically a few versions behind your current one. In the example above, ALP version 8.8.3 was used by later versions of 8.8.6. An unmaintained lookup table can be found [in this gist](https://gist.github.com/nik-al/6c3a8afdc86cb0a1a80737061e5784b2).
 
 **Solution:**
 
