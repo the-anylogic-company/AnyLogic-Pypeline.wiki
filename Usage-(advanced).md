@@ -73,7 +73,7 @@ _The following functions can have 'X' replaced with 'Packages', 'Classes', or 'N
 
 Take the following model for example. 
 
-![ss-75](https://user-images.githubusercontent.com/40703071/202037873-864bfc05-5389-41af-bc5e-e9a5defbfff6.png)
+![ss-75](images/202037873-864bfc05-5389-41af-bc5e-e9a5defbfff6.png)
 
 
 In the button is the following code:
@@ -161,11 +161,11 @@ The third argument will depend on your intended usage of the newly created agent
 
 Say we have a Worker agent type with parameters of various types (as shown in the image below).
 
-![image](https://user-images.githubusercontent.com/40703071/159091901-0d4945aa-2c96-4e09-be97-35d8ed97ddcc.png)
+![image](images/159091901-0d4945aa-2c96-4e09-be97-35d8ed97ddcc.png)
 
 Our model assets consists of one JSON file for the boss of our company and another JSON file with a list of employees. In our model - namely, our Main agent - we might want to keep the boss separated from our workers (let's pretend that's important for the model logic). To do this, we'll use a variable and an agent population as the intended eventual destinations for our converted agents. Samples of the files and model objects can be seen in the image below.
 
-![image](https://user-images.githubusercontent.com/40703071/159092844-440a2d4e-370f-481d-b08e-cca920dff615.png)
+![image](images/159092844-440a2d4e-370f-481d-b08e-cca920dff615.png)
 
 By using the [Text File object](https://anylogic.help/anylogic/connectivity/text-file.html), we can easily read the text context from both of these files and store the content in two String variables: `jsonTextBoss` and `jsonTextEmps`.
 

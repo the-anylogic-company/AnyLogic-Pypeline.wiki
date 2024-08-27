@@ -12,7 +12,7 @@ When trying to add the library, you receive a message about how "the model was c
 
 _Example:_
 
-![324171160-9b1ea26d-9529-495b-90f3-7f0d8d77c874](https://github.com/the-anylogic-company/AnyLogic-Pypeline/assets/40703071/61138e65-e4cb-4b97-b3fa-5a57f661e7a7)
+![324171160-9b1ea26d-9529-495b-90f3-7f0d8d77c874](images/324191148-61138e65-e4cb-4b97-b3fa-5a57f661e7a7.png)
 
 **Explanation:**
 

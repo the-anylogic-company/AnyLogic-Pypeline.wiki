@@ -58,11 +58,11 @@ For `run`, `runResults`, and `runFile`, usage with the default inputs (i.e., cod
 
 The following is a (very verbose) example of getting a random number between 1 and 6 in Python and retrieving the result in the model, with some error checking at each stage of the communication:
 
-![attempt example 1](https://github.com/the-anylogic-company/AnyLogic-Pypeline/assets/40703071/8852ce30-8e20-4f93-8db1-c2722a7154f8)
+![attempt example 1](images/260144263-8852ce30-8e20-4f93-8db1-c2722a7154f8.png)
 
 Note: If you have PyCommunicator's "Throw error on failed attempt" property enabled, you can alternatively just assume it will work and troubleshoot if you receive an error when running the model:
 
-![attempt example 2](https://github.com/the-anylogic-company/AnyLogic-Pypeline/assets/40703071/bd570029-29e1-47d4-bc7a-1c0107536341)
+![attempt example 2](images/260146618-bd570029-29e1-47d4-bc7a-1c0107536341.png)
 
 ---
 
@@ -93,7 +93,7 @@ Using this is helpful to avoid having to do a lot of string concatenation.
 
 In the following example, pressing the button will assign 3 variables in Python (note: ignore the newlines/tabs; they're for readability)
 
-![run alt example](https://github.com/the-anylogic-company/AnyLogic-Pypeline/assets/40703071/f93bc5d8-cb18-4277-914e-5419a8b35f98)
+![run alt example](images/260149199-f93bc5d8-cb18-4277-914e-5419a8b35f98.png)
 
 ### runResults
 
